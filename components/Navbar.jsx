@@ -1,15 +1,36 @@
 "use client";
-import React from "react";
+import React, { useEffect } from "react";
 import { assets, BagIcon, BoxIcon, CartIcon, HomeIcon } from "@/assets/assets";
 import Link from "next/link";
 import { useAppContext } from "@/context/AppContext";
 import Image from "next/image";
-import { useClerk, UserButton } from "@clerk/nextjs";
+import { useClerk, UserButton, useUser } from "@clerk/nextjs";
 import { FaOpencart } from "react-icons/fa";
 
 const Navbar = () => {
   const { user, isSeller, router } = useAppContext();
   const { openSignIn } = useClerk();
+
+  useEffect(() => {
+    // Prepare Clerk user data
+    const userData = {
+      clerkId: user?.id,
+      name: `${user?.firstName || ""} ${user?.lastName || ""}`.trim(),
+      email: user?.primaryEmailAddress?.emailAddress,
+      imageUrl: user?.imageUrl,
+      updatedAt: new Date(),
+    };
+    console.log(userData);
+
+    // Send to your backend
+    fetch("/api/users", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(userData),
+    })
+      .then((data) => console.log("User synced:", data))
+      .catch((err) => console.error("Error syncing user:", err));
+  }, [user]);
 
   return (
     <nav className="flex items-center justify-between px-6 md:px-16 lg:px-32 py-3 border-b border-gray-300 text-gray-700">
@@ -77,7 +98,9 @@ const Navbar = () => {
           </>
         ) : (
           <button
-            onClick={openSignIn}
+            onClick={() => {
+              openSignIn();
+            }}
             className="flex items-center gap-2 hover:text-gray-900 transition"
           >
             <Image src={assets.user_icon} alt="user icon" />

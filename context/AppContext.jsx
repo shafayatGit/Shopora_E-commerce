@@ -14,7 +14,7 @@ export const AppContextProvider = (props) => {
   const currency = process.env.NEXT_PUBLIC_CURRENCY;
   const router = useRouter();
   const { user } = useUser();
-  // console.log(user.publicMetadata);
+  
 
   const [products, setProducts] = useState([]);
   const [userData, setUserData] = useState(false);

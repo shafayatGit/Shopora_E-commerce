@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 52, "column": 0}, "map": {"version":3,"sources":["file:///Users/shafayathossain/Documents/Projects-b11/shopora_E-commerce/app/api/test/route.js"],"sourcesContent":["\nexport async function GET() {\n  try {\n    return Response.json({ message: \"DB Connected!!!\" });\n  } catch (err) {\n    return Response.json({ ok: false, error: err.message });\n  }\n}"],"names":[],"mappings":";;;AACO,eAAe;IACpB,IAAI;QACF,OAAO,SAAS,IAAI,CAAC;YAAE,SAAS;QAAkB;IACpD,EAAE,OAAO,KAAK;QACZ,OAAO,SAAS,IAAI,CAAC;YAAE,IAAI;YAAO,OAAO,IAAI,OAAO;QAAC;IACvD;AACF","debugId":null}}]
+}

@@ -1,0 +1,49 @@
+{
+  "node": {
+    "7f6011a3793f59e48030a9145ec51ff758e6871a91": {
+      "workers": {
+        "app/product/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/product/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/product/[id]/page": "action-browser"
+      }
+    },
+    "7fdebd3331cb2d5dd5caf99b9601179a09c8860dfe": {
+      "workers": {
+        "app/product/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/product/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/product/[id]/page": "action-browser"
+      }
+    },
+    "7fededc5b6b5f5b70c2c4cbcd6b77bc6e0b0e34358": {
+      "workers": {
+        "app/product/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/product/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/product/[id]/page": "action-browser"
+      }
+    },
+    "7fa1369b6101c7e83008e8efea0fd1121c627782a0": {
+      "workers": {
+        "app/product/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/product/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/product/[id]/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}
